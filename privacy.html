@@ -258,13 +258,13 @@
         </tr>
         <tr>
           <td>Device &amp; diagnostic data</td>
-          <td>A random, anonymous per-install identifier (not tied to your name or email), used to apply the AI allowance and rate-limit AI features fairly, and to count how the ATLAS Pro screen is used; crash reports and performance data if the app errors.</td>
+          <td>A random, anonymous per-install identifier (not tied to your name or email), used to apply the AI allowance and rate-limit AI features fairly, and to count how the ATLAS PRO screen is used; crash reports and performance data if the app errors.</td>
           <td>Automatically, for app stability and abuse prevention.</td>
         </tr>
         <tr>
-          <td>Onboarding &amp; ATLAS Pro screen usage</td>
-          <td>Which steps of the first-run setup you saw and whether you skipped them, which version of the setup and of the ATLAS Pro screen you saw, the plan you picked, how long the screen was open in front of you (in seconds, counted only while the app is in the foreground), and whether you bought, restored or closed it, with the per-install identifier and, if you're signed in, your account id. If you delete your account, these records lose your account id.</td>
-          <td>When the first-run setup or the ATLAS Pro screen opens. Stored with Supabase.</td>
+          <td>Onboarding &amp; ATLAS PRO screen usage</td>
+          <td>Which steps of the first-run setup you saw and whether you skipped them, which version of the setup and of the ATLAS PRO screen you saw, the plan you picked, how long the screen was open in front of you (in seconds, counted only while the app is in the foreground), and whether you bought, restored or closed it, with the per-install identifier and, if you're signed in, your account id. If you delete your account, these records lose your account id.</td>
+          <td>When the first-run setup or the ATLAS PRO screen opens. Stored with Supabase.</td>
         </tr>
         <tr>
           <td>Retention counts and reminders</td>
@@ -302,10 +302,10 @@
       <li><strong>To run the app:</strong> your training data drives the recovery map, insights, and progress charts — all computed either on your device or from your own backed-up data.</li>
       <li><strong>To sync across devices:</strong> if you're signed in, your logs, saved workouts, and bodyweight history back up so switching phones doesn't lose your history.</li>
       <li><strong>To power AI features:</strong> the AI Planner, AI Coach, and Import Workouts send the relevant text/photo and a summary of your recent training to our servers, which use a third-party AI provider to generate the plan, answer, or parsed workout — see Section 4.</li>
-      <li><strong>To manage your subscription:</strong> so ATLAS Pro features unlock correctly and stay unlocked across devices.</li>
+      <li><strong>To manage your subscription:</strong> so ATLAS PRO features unlock correctly and stay unlocked across devices.</li>
       <li><strong>To fix bugs:</strong> crash and error reports help us find and fix problems — they're not used for anything else.</li>
-      <li><strong>To improve the app:</strong> counts of how the ATLAS Pro screen is used show which version explains Pro most clearly. They are never sold or used for advertising.</li>
-      <li><strong>Legal basis (EU/UK):</strong> running the app and your subscription is necessary to provide the service you asked for; crash reporting, abuse prevention and counting how the ATLAS Pro screen is used rest on our legitimate interest in a stable, fair service and in improving the app; and the health-related information above is processed on your <strong>explicit consent</strong>, given in the app sheet and withdrawable in Profile → Privacy.</li>
+      <li><strong>To improve the app:</strong> counts of how the ATLAS PRO screen is used show which version explains Pro most clearly. They are never sold or used for advertising.</li>
+      <li><strong>Legal basis (EU/UK):</strong> running the app and your subscription is necessary to provide the service you asked for; crash reporting, abuse prevention and counting how the ATLAS PRO screen is used rest on our legitimate interest in a stable, fair service and in improving the app; and the health-related information above is processed on your <strong>explicit consent</strong>, given in the app sheet and withdrawable in Profile → Privacy.</li>
       <li><strong>To apply the AI allowance and prevent abuse:</strong> your account id lets us count the free AI coach messages for an account, and the anonymous device identifier lets us count the ATLAS PRO allowance for an install, so that no account or install can use the AI without limit. The AI Coach needs an account, so the free messages stay with you if you reinstall the app or change phone. That keeps a free tier sustainable.</li>
     </ul>
   </section>
@@ -315,7 +315,7 @@
     <p>ATLAS relies on a small number of infrastructure providers to function. None of them are permitted to use your data for their own purposes — they process it only to provide the service ATLAS uses them for.</p>
     <ul>
       <li><strong>Supabase</strong> — hosts the database and handles account sign-in for anyone who creates an account.</li>
-      <li><strong>Onboarding and ATLAS Pro screen usage events</strong>, stored in Supabase — to compare two versions of the first-run setup and the ATLAS Pro screen, ATLAS records which steps you saw, whether you skipped them, which version of the screen you saw, the plan you chose, how long the screen was open in front of you (counted only while the app is in the foreground, so we can tell a screen that was read from one that was skipped), and whether you bought, restored or closed it. We use this only to compare designs and decide which one to keep; it is not used for advertising and is not shared with advertisers. Each record carries the random per-install identifier and, if you are signed in, your account id. It does not include your injury notes, body weight or anything you typed. You can stop this in Profile → Privacy (Share crash reports and anonymous usage).</li>
+      <li><strong>Onboarding and ATLAS PRO screen usage events</strong>, stored in Supabase — to compare two versions of the first-run setup and the ATLAS PRO screen, ATLAS records which steps you saw, whether you skipped them, which version of the screen you saw, the plan you chose, how long the screen was open in front of you (counted only while the app is in the foreground, so we can tell a screen that was read from one that was skipped), and whether you bought, restored or closed it. We use this only to compare designs and decide which one to keep; it is not used for advertising and is not shared with advertisers. Each record carries the random per-install identifier and, if you are signed in, your account id. It does not include your injury notes, body weight or anything you typed. You can stop this in Profile → Privacy (Share crash reports and anonymous usage).</li>
       <li><strong>RevenueCat</strong> — manages subscription status. It receives your ATLAS account id (or, signed out, a random RevenueCat id) as the customer id, plus your purchase and subscription status. It does not receive your card details.</li>
       <li><strong>Apple</strong> — processes all payments on iPhone, and provides Sign in with Apple if you use it. ATLAS never sees or stores your payment details.</li>
           <li><strong>Google</strong> — on Android, processes all payments through Google Play billing, and provides Sign in with Google if you use it. ATLAS never sees or stores your payment details.</li>
@@ -341,7 +341,7 @@
       <li><strong>On your device:</strong> kept until you delete the app or sign out (signing out clears this device's copy).</li>
       <li><strong>AI requests:</strong> ATLAS does not store what you send to or receive from the AI Coach, plans or import. The AI provider keeps API inputs and outputs for up to 30 days, then deletes them, except where a request is flagged for a policy violation (kept longer) or the law requires it.</li>
       <li><strong>Crash reports (Sentry):</strong> up to 30 days, the free-plan default.</li>
-      <li><strong>Usage events (onboarding, ATLAS Pro screen and retention counts):</strong> 12 months, then deleted. Records not tied to an account are kept as anonymous statistics.</li>
+      <li><strong>Usage events (onboarding, ATLAS PRO screen and retention counts):</strong> 12 months, then deleted. Records not tied to an account are kept as anonymous statistics.</li>
       <li><strong>AI allowance counters (Supabase):</strong> the record described in Section 1 (per account for the free coach messages, per install for ATLAS PRO) is kept while it is in use, deleted if unused for 365 days, and deleted when you delete your account.</li>
       <li><strong>Update checks (Expo) and website logs (GitHub):</strong> kept per those providers' own retention.</li>
       <li><strong>Backups:</strong> we take an encrypted backup of our database once a day so data can be recovered after an outage or mistake. Each backup is kept for 30 days and then deleted automatically. When you delete your account, your data is removed from the live database immediately and disappears from backups within 30 days as the older backups expire. A backup is only ever used to restore the service, not to bring back an account you deleted.</li>
@@ -356,7 +356,7 @@
       <li><strong>Deletion:</strong> in the app, go to Profile → Delete account. It permanently removes your account, profile, workouts, saved workouts, custom exercises, body weight entries, training backup and AI allowance counters from our database, immediately. It also revokes ATLAS's Sign in with Apple access (if you used it) and deletes your RevenueCat customer record (your purchase history and customer id). Both are attempted first and, if either cannot be reached at that moment, the account is deleted anyway. Deleting your account does not cancel an active subscription; cancel it in your Apple ID settings, or in Google Play → Subscriptions on Android. If you used Sign in with Google, you can also remove ATLAS's access in your Google Account under Security → Your connections to third-party apps &amp; services. It does not remove:
         <ul>
           <li><strong>Crash reports already in Sentry.</strong> They contain no name, email or IP address and expire on Sentry's retention schedule above.</li>
-          <li><strong>Anonymous device usage events.</strong> Onboarding and ATLAS Pro screen records lose your account id when you delete your account, but stay under the random per-install identifier, which is not linked to your name or email. Deleting the app does not remove them; email us to have them deleted by device identifier.</li>
+          <li><strong>Anonymous device usage events.</strong> Onboarding and ATLAS PRO screen records lose your account id when you delete your account, but stay under the random per-install identifier, which is not linked to your name or email. Deleting the app does not remove them; email us to have them deleted by device identifier.</li>
           <li><strong>Copies in our encrypted backups,</strong> which expire within 30 days (see Section 5).</li>
                 <li><strong>Records of a purchase kept by Apple or Google.</strong></li>
         </ul>
