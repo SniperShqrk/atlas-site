@@ -187,7 +187,7 @@
 <div class="wrap">
   <header class="masthead">
     <span class="wordmark">Atlas</span>
-    <span class="doc-meta">Last updated 8 December 2026</span>
+    <span class="doc-meta">Last updated 24 December 2026</span>
   </header>
 
   <main id="main">
@@ -276,6 +276,11 @@
           <td>For a free account, tied to your account id (a random identifier, not your name or email): how many free AI coach messages were used. For ATLAS PRO, tied to the random per-install identifier: when the current period began and how much of its allowance has been used (a number). No message text, plan or photo is kept for this.</td>
           <td>Each time you use the AI Coach, AI Planner or Import Workouts. Stored with Supabase.</td>
         </tr>
+        <tr>
+          <td>Exercise pictures</td>
+          <td>Which picture or video your phone asks for (the exercise, and light or dark), and the IP address it asks from. Your account, the per-install identifier and what you log are not sent with it.</td>
+          <td>The first time you open an exercise's page or play its video, and again only if your phone has cleared the file since. Sent by Cloudflare.</td>
+        </tr>
       </table>
     </div>
 
@@ -321,6 +326,7 @@
           <li><strong>Google</strong> — on Android, processes all payments through Google Play billing, and provides Sign in with Google if you use it. ATLAS never sees or stores your payment details.</li>
       <li><strong>Sentry</strong> — receives crash and error reports and light performance data. Reports are scrubbed in the app before they are sent: no request contents, no text you typed, no email, IP address or device name. On by default; you can turn it off in Profile → Privacy.</li>
       <li><strong>Expo (Expo Application Services)</strong> — delivers app updates. When the app checks for an update, Expo receives your IP address, your device's operating system, the app version and the update it already has. It receives no training data.</li>
+      <li><strong>Cloudflare</strong> — keeps the exercise pictures and videos and sends them to the app. It receives your IP address and which picture is asked for. It receives none of your training data and nothing that names you.</li>
       <li><strong>Anthropic</strong> — the AI provider (Claude models) behind the AI Planner, AI Coach and Import Workouts. It receives the specific content of your request, your goal and equipment, injury notes, body weight if provided, and a summary of your recent training, solely to generate the response you asked for. Anthropic processes this to answer the request, under its API terms. ATLAS does not send it your name or email.</li>
       <li><strong>Render</strong> — hosts the ATLAS server that relays AI requests. It keeps short-lived pacing counters in memory, and its logs include request IP addresses.</li>
       <li><strong>GitHub</strong> — stores our encrypted nightly database backups (see Section 5), and hosts this website (atlasfitness.xyz) on GitHub Pages. Backups are encrypted before they reach GitHub with a key GitHub does not hold, so GitHub cannot read them. Like any web host, GitHub Pages may log visitors' IP addresses. This website sets no cookies, runs no analytics or advertising trackers, and loads no third-party fonts or scripts, so it needs no cookie banner.</li>
@@ -343,7 +349,7 @@
       <li><strong>Crash reports (Sentry):</strong> up to 30 days, the free-plan default.</li>
       <li><strong>Usage events (onboarding, ATLAS PRO screen and retention counts):</strong> 12 months, then deleted. Records not tied to an account are kept as anonymous statistics.</li>
       <li><strong>AI allowance counters (Supabase):</strong> the record described in Section 1 (per account for the free coach messages, per install for ATLAS PRO) is kept while it is in use, deleted if unused for 365 days, and deleted when you delete your account.</li>
-      <li><strong>Update checks (Expo) and website logs (GitHub):</strong> kept per those providers' own retention.</li>
+      <li><strong>Update checks (Expo), requests for exercise pictures (Cloudflare) and website logs (GitHub):</strong> kept per those providers' own retention.</li>
       <li><strong>Backups:</strong> we take an encrypted backup of our database once a day so data can be recovered after an outage or mistake. Each backup is kept for 30 days and then deleted automatically. When you delete your account, your data is removed from the live database immediately and disappears from backups within 30 days as the older backups expire. A backup is only ever used to restore the service, not to bring back an account you deleted.</li>
     </ul>
   </section>
