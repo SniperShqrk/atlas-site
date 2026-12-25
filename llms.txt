@@ -1,14 +1,14 @@
 # ATLAS
 
-> ATLAS is a strength-training log for iPhone and Android. You log every set for free; ATLAS reads your workouts and tells you which muscles are recovered, which you are neglecting, where push and pull are out of balance and which lifts have stalled. The AI coach, free to try with 10 messages, proposes changes you approve (every change can be undone). ATLAS PRO adds an AI workout planner and about 250 coach messages a month.
+> ATLAS is a strength-training log for iPhone and Android. You log every set for free; ATLAS reads your workouts and tells you which muscles are recovered, which you are neglecting, where push and pull are out of balance and which lifts have stalled. The AI coach, free to try with 10 messages, proposes changes you approve (changes to your plan can be undone). ATLAS PRO adds the full diagnosis, an AI workout planner and program import, and about 250 coach messages a month, shared with the planner and program import (an estimate that ATLAS may change).
 
-Status (8 December 2026): ATLAS is live on the App Store (iPhone) and Google Play (Android). Both are free to download. There is no free trial and no ads.
+Status (25 December 2026): ATLAS is live on the App Store (iPhone) and Google Play (Android). Both are free to download. There is no free trial and no ads.
 
 ATLAS is created by Hugo Sheehan, an independent developer.
 
 ## Pricing
-- Free: unlimited workout logging and history, recovery map, records, import from Strong or Hevy, export of your history.
-- ATLAS PRO: EUR 4.99 a month or EUR 29.99 a year (your store shows your currency). Full diagnosis, AI planner, about 250 AI coach messages a month, strength charts beyond 90 days (the last 90 days are free).
+- Free: unlimited workout logging and history, recovery map, records, import from Strong, Hevy or Gravitus, export of your history, 3 saved workouts, 3 plans and 5 custom exercises.
+- ATLAS PRO: €4.99 a month, €29.99 a year or €99.99 once for life (your store shows your currency). Full diagnosis, AI coach, AI planner and program import, which share about 250 messages a month (an estimate that ATLAS may change), strength charts beyond 90 days (the last 90 days are free), 20 saved workouts, 10 plans and unlimited custom exercises.
 
 ## Pages
 - [Home](https://atlasfitness.xyz/): what ATLAS does, pricing and questions.
@@ -18,6 +18,6 @@ ATLAS is created by Hugo Sheehan, an independent developer.
 - [Privacy policy](https://atlasfitness.xyz/privacy.html) and [Terms](https://atlasfitness.xyz/terms.html).
 
 ## Not offered
-No nutrition database, no wearable readiness scores, no voice logging, no public leaderboards, no social feed. An account is optional and only backs up and syncs training.
+No nutrition database, no wearable readiness scores, no voice logging, no public leaderboards, no social feed. An account is optional: it backs up and syncs training, and it brings the ten free coach messages.
 
 Contact: support@atlasfitness.xyz
