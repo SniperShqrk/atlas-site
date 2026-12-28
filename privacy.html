@@ -186,7 +186,7 @@
 <div class="wrap">
   <header class="masthead">
     <span class="wordmark">Atlas</span>
-    <span class="doc-meta">Last updated 24 December 2026</span>
+    <span class="doc-meta">Last updated 28 December 2026</span>
   </header>
 
   <main id="main">
@@ -276,6 +276,11 @@
           <td>Each time you use the AI Coach, AI Planner or Import Workouts. Stored with Supabase.</td>
         </tr>
         <tr>
+          <td>Reported coach answers</td>
+          <td>Only when you report an answer from the AI Coach: that day's whole chat with the coach (your messages can include health details, such as an injury), which answer you reported, your reason, your note if you wrote one, and the app version. It carries your account id if you're signed in, or the random per-install identifier if you're not.</td>
+          <td>When you tap Send report. Stored with Supabase.</td>
+        </tr>
+        <tr>
           <td>Exercise pictures</td>
           <td>Which picture or video your phone asks for (the exercise, and light or dark), and the IP address it asks from. Your account, the per-install identifier and what you log are not sent with it.</td>
           <td>The first time you open an exercise's page or play its video, and again only if your phone has cleared the file since. Sent by Cloudflare.</td>
@@ -310,6 +315,7 @@
       <li><strong>To fix bugs:</strong> crash and error reports help us find and fix problems — they're not used for anything else.</li>
       <li><strong>To improve the app:</strong> counts of how the ATLAS PRO screen is used show which version explains Pro most clearly. They are never sold or used for advertising.</li>
       <li><strong>Legal basis (EU/UK):</strong> running the app and your subscription is necessary to provide the service you asked for; crash reporting, abuse prevention and counting how the ATLAS PRO screen is used rest on our legitimate interest in a stable, fair service and in improving the app; and the health-related information above is processed on your <strong>explicit consent</strong>, given in the app sheet and withdrawable in Profile → Privacy.</li>
+      <li><strong>To look into coach answers you report:</strong> the developer reads the report to find what went wrong and to fix the coach. It is not used for anything else.</li>
       <li><strong>To apply the AI allowance and prevent abuse:</strong> your account id lets us count the free AI coach messages for an account, and the anonymous device identifier lets us count the ATLAS PRO allowance for an install, so that no account or install can use the AI without limit. The AI Coach needs an account, so the free messages stay with you if you reinstall the app or change phone. That keeps a free tier sustainable.</li>
     </ul>
   </section>
@@ -344,7 +350,8 @@
     <ul>
       <li><strong>Your account and backup:</strong> kept while your account exists, and deleted when you delete your account.</li>
       <li><strong>On your device:</strong> kept until you delete the app or sign out (signing out clears this device's copy).</li>
-      <li><strong>AI requests:</strong> ATLAS does not store what you send to or receive from the AI Coach, plans or import. The AI provider keeps API inputs and outputs for up to 30 days, then deletes them, except where a request is flagged for a policy violation (kept longer) or the law requires it.</li>
+      <li><strong>AI requests:</strong> ATLAS does not store what you send to or receive from the AI Coach, plans or import, unless you report a coach answer (next line). The AI provider keeps API inputs and outputs for up to 30 days, then deletes them, except where a request is flagged for a policy violation (kept longer) or the law requires it.</li>
+      <li><strong>Reported coach answers (Supabase):</strong> 12 months, then deleted, or sooner if you delete your account. Email us to have one deleted before that.</li>
       <li><strong>Crash reports (Sentry):</strong> up to 30 days, the free-plan default.</li>
       <li><strong>Usage events (onboarding, ATLAS PRO screen and retention counts):</strong> 12 months, then deleted. Records not tied to an account are kept as anonymous statistics.</li>
       <li><strong>AI allowance counters (Supabase):</strong> the record described in Section 1 (per account for the free coach messages, per install for ATLAS PRO) is kept while it is in use, deleted if unused for 365 days, and deleted when you delete your account.</li>
@@ -358,10 +365,11 @@
     <ul>
       <li><strong>Export:</strong> ATLAS includes a free CSV export of your workout history at any time, from Profile → Your data.</li>
       <li><strong>Access or correction:</strong> email us and we'll confirm exactly what's on file for your account.</li>
-      <li><strong>Deletion:</strong> in the app, go to Profile, tap your account row near the top (it shows your @username), then tap Delete account. It permanently removes your account, profile, workouts, saved workouts, custom exercises, body weight entries, training backup and AI allowance counters from our database, immediately. It also revokes ATLAS's Sign in with Apple access (if you used it) and deletes your RevenueCat customer record (your purchase history and customer id). Both are attempted first and, if either cannot be reached at that moment, the account is deleted anyway. Deleting your account does not cancel an active subscription; cancel it in your Apple ID settings, or in Google Play → Subscriptions on Android. If you used Sign in with Google, you can also remove ATLAS's access in your Google Account under Security → Your connections to third-party apps &amp; services. It does not remove:
+      <li><strong>Deletion:</strong> in the app, go to Profile, tap your account row near the top (it shows your @username), then tap Delete account. It permanently removes your account, profile, workouts, saved workouts, custom exercises, body weight entries, training backup, AI allowance counters and the coach answers you reported while signed in from our database, immediately. It also revokes ATLAS's Sign in with Apple access (if you used it) and deletes your RevenueCat customer record (your purchase history and customer id). Both are attempted first and, if either cannot be reached at that moment, the account is deleted anyway. Deleting your account does not cancel an active subscription; cancel it in your Apple ID settings, or in Google Play → Subscriptions on Android. If you used Sign in with Google, you can also remove ATLAS's access in your Google Account under Security → Your connections to third-party apps &amp; services. It does not remove:
         <ul>
           <li><strong>Crash reports already in Sentry.</strong> They contain no name, email or IP address and expire on Sentry's retention schedule above.</li>
           <li><strong>Anonymous device usage events.</strong> Onboarding and ATLAS PRO screen records lose your account id when you delete your account, but stay under the random per-install identifier, which is not linked to your name or email. Deleting the app does not remove them; email us to have them deleted by device identifier.</li>
+          <li><strong>Coach answers you reported while signed out.</strong> They carry only the random per-install identifier and are deleted after 12 months; email us to have them deleted sooner.</li>
           <li><strong>Copies in our encrypted backups,</strong> which expire within 30 days (see Section 5).</li>
                 <li><strong>Records of a purchase kept by Apple or Google.</strong></li>
         </ul>
